@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+checkpoints/
+data/
+logs/
+plots/
+run.pid
+*.pt
+*.tar.gz
+*.zip
